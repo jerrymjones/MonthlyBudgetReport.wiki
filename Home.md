@@ -1,0 +1,65 @@
+# Introducing Monthly Budget Report
+
+Monthly Budget Report is an extension for the [Moneydance](https://moneydance.com/)
+Personal Finance app to help you report how well you are meeting your monthly spending 
+goals. The main reason to use this extension instead of the built in Moneydance 
+budget report is that this extension properly handles negative budget amounts.
+I see a budget as being fluid throughout the year. Budget amounts always need
+to be updated throughout the year as spending changes and I like to be able to 
+borrow from categories I'm under spending while allocating the extra to categories
+that are becoming overspent. There may also be special occasions, such as when someone
+refunds part of the money spent earlier in the year that you may need to enter a 
+negative budget amount so that the budget accurately reflects the changes. An
+example would be for car insurance. At times our insurer may issue a refund of
+some of the earlier premium based on conditions during the year. Of course I 
+could just adjust the earlier amounts to get to the proper amount spent but I'd
+rather be able to track exactly what happened in the budget. If you don't want 
+that ability, you may just want to use the default Moneydance budget report.
+
+**Note** that Monthly Budget Report will only work with budgets created with a
+Monthly period. These can be created in the normal Moneydance way or you can use
+my companion extension [Monthly Budget Editor](https://github.com/jerrymjones/MonthlyBudgetEditor) which
+allows for negative budget amounts along with easy entry of budget amounts in 
+a compact spreadsheet style format.
+
+# Known Limitations
+
+* Only monthly budgets can be used with this extension. At present, only calendar year budgets are supported. If there is enough interest I may consider adding fiscal year support but that will complicate the code quite a bit.
+* Mixed currencies are also not supported and in fact I have only tested this using US dollars. It should work with other currencies but when problems are found, please submit an [issue](https://github.com/jerrymjones/MonthlyBudgetReport/issues) with details.
+* I originally planned to have a screen to select the categories to budget and report on but I found I really didn't need one. If you don't want to enter budget data for a category just leave the amounts set to 0. Categories that are hidden or inactive will not be presented.
+* Categories with children are assumed to be roll-up categories and they cannot be edited. In the reports you can select whether or not to show these totals.
+
+
+# Using Monthly Budget Report
+
+1. Install the extension per the instructions in the [readme](https://github.com/jerrymjones/MonthlyBudgetReport/blob/main/README.md) file.
+
+2. Select **Extensions > Monthly Budget Report** to open the budget report window.
+
+3. The first time Monthly Budget Report is run (until a default report is Memorized), you will be presented with a dialog to create a default budget report. You can leave the defaults or modify them as desired. Click OK when you are happy with the settings.
+
+![Create Default Budget Report](https://user-images.githubusercontent.com/19445409/216498596-2b0b7de2-63e4-4fb9-9e85-0c4d5cbad741.png)
+
+4. After clicking OK in the previous step, your report should be displayed. At this point it is best to go ahead and click the Memorize button. Enter a name for your report then click on the **Default** button to make this the default report that is run whenever you run the Monthly Budget Report extension. Clicking **OK** will save the report but not make it default so you will get prompted every time you start the extension to create a default report.
+
+![Memorize Report](https://user-images.githubusercontent.com/19445409/216499540-4b901f13-6184-4119-ae45-ad7540a83deb.png)
+
+5. You can create additional reports and save them by clicking on the **Memorize** button. Click **OK** to save it or **Default** to make it the new default report. At the top of the report window is a drop down where you can select the report to display. Select one, click **Memorize** then click **Forget** and the report will be deleted.
+
+**Notes about budget report periods:**
+
+* *Automatic* - Creates a report that automatically captures the current year through the end of the current month. The year and months covered automatically update as time passes without any user interaction needed. Many budget reports have "year to date" or "month to date" selections but I don't use them because they aren't that useful. I guess the budget amounts are scaled by the day in the month divided by the days in the month. The reports here always use the monthly budget as a whole, there is no scaling.
+* *This Year* - Includes the actual spending and the total budgeted amounts for the entire year even if its only January. As with automatic, this year will automatically change years as the calendar changes.
+* *Last Year* - Includes the actual spending and total budgeted for the entire prior year.
+* *This Month* - Includes the actual spending and total budgeted for the current month.
+* *Last Month* - Includes the actual spending and total budgeted for the previous month.
+* *Custom* - Allows selection of the exact year, start month and end month for the report. This is the only report type that doesn't automatically update as time passes.
+
+# Submitting Issues
+
+Submit an [issue](https://github.com/jerrymjones/MonthlyBudgetReport/issues).
+
+# Acknowledgements
+
+* I want to thank Michael Bray who wrote an extension called Budget Generator and made the source code available online. While Monthly Budget Report was written with a bit different approach, his code helped tremendously in understanding the Moneydance API.
+* I also want to thank Shannon Hickey for the TablePrintable code that adds additional header and footer capabilities to printed reports.
