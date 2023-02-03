@@ -1,5 +1,7 @@
 # Introducing Monthly Budget Report
 
+![Budget Report Window](https://user-images.githubusercontent.com/19445409/216652689-e32ea536-3e03-4ab4-adfc-c292a2e10be2.png)
+
 Monthly Budget Report is an extension for the [Moneydance](https://moneydance.com/)
 Personal Finance app to help you report how well you are meeting your monthly spending 
 goals. The main reason to use this extension instead of the built in Moneydance 
@@ -45,6 +47,10 @@ a compact spreadsheet style format.
 ![Memorize Report](https://user-images.githubusercontent.com/19445409/216499540-4b901f13-6184-4119-ae45-ad7540a83deb.png)
 
 5. You can create additional reports and save them by clicking on the **Memorize** button. Click **OK** to save it or **Default** to make it the new default report. At the top of the report window is a drop down where you can select the report to display. Select one, click **Memorize** then click **Forget** and the report will be deleted.
+
+6. You can click on the **Export** button if you want to export the data from the report. Formats include tab delimited, comma separated (CSV) and HTML. You can copy this output to the clipboard or save to a file.
+
+![Export Popup](https://user-images.githubusercontent.com/19445409/216654054-c438ac87-2d10-40b6-8779-44f4134702e2.jpg)
 
 **Notes about budget report periods:**
 
