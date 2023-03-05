@@ -30,7 +30,7 @@ another companion that creates a Summary Page widget which also works properly w
 * Only monthly budgets can be used with this extension. At present, only calendar year budgets are supported. If there is enough interest I may consider adding fiscal year support but that will complicate the code quite a bit.
 * Mixed currencies are also not supported and in fact I have only tested this using US dollars. It should work with other currencies but when problems are found, please submit an [issue](https://github.com/jerrymjones/MonthlyBudgetReport/issues) with details.
 * I originally planned to have a screen to select the categories to budget and report on but I found I really didn't need one. If you don't want to enter budget data for a category just leave the amounts set to 0. Categories that are hidden or inactive will not be presented.
-* Categories with children are assumed to be roll-up categories and they cannot be edited. In the reports you can select whether or not to show these totals.
+* Categories with children are assumed to be roll-up categories and they cannot be edited. In the reports you can select whether or not to show these totals. See [Philosophy](https://github.com/jerrymjones/MonthlyBudgetReport/wiki/#Philosophy) below.
 * This extension works best if your computer has at least a 1280 x 720 minimum display resolution.
 
 # Using Monthly Budget Report
@@ -61,6 +61,10 @@ another companion that creates a Summary Page widget which also works properly w
 * *This Month* - Includes the actual spending and total budgeted for the current month.
 * *Last Month* - Includes the actual spending and total budgeted for the previous month.
 * *Custom* - Allows selection of the exact year, start month and end month for the report. This is the only report type that doesn't automatically update as time passes.
+
+# Philosophy
+
+Whenever a category has children, I assume this category to be a roll-up (or totals) category for the children below it. Transactions should not be assigned to a parent category because the children below it provide an additional level of detail when transactions are assigned to them, otherwise, the parent wouldn’t need to have children. The parent budget is just the sum of the  budgets below it, you can’t edit parent budget values in *Monthly Budget Editor* and you will get unexpected results if you edit these in the default Moneydance budget editor. Monthly budget Report and Monthly Budget Bars will correctly total transactions assigned to parent categories but you really should avoid assigning transactions to a parent category.
 
 # Submitting Issues
 
