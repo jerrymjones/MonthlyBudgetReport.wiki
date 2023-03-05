@@ -22,7 +22,8 @@ that ability, you may just want to use the default Moneydance budget report.
 Monthly period. These can be created in the normal Moneydance way or you can use
 my companion extension [Monthly Budget Editor](https://github.com/jerrymjones/MonthlyBudgetEditor) which
 allows for negative budget amounts along with easy entry of budget amounts in 
-a compact spreadsheet style format.
+a compact spreadsheet style format. I have also created [Monthly Budget Bars](https://github.com/jerrymjones/MonthlyBudgetBars) 
+another companion that creates a Summary Page widget which also works properly with negative budget amounts.
 
 # Known Limitations
 
