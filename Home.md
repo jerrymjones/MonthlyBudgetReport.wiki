@@ -28,7 +28,6 @@ another companion that creates a Summary Page widget which also works properly w
 # Known Limitations
 
 * Only monthly budgets can be used with this extension. At present, only calendar year budgets are supported. If there is enough interest I may consider adding fiscal year support but that will complicate the code quite a bit.
-* Mixed currencies are also not supported and in fact I have only tested this using US dollars. It should work with other currencies but when problems are found, please submit an [issue](https://github.com/jerrymjones/MonthlyBudgetReport/issues) with details.
 * I originally planned to have a screen to select the categories to budget and report on but I found I really didn't need one. If you don't want to enter budget data for a category just leave the amounts set to 0. Categories that are hidden or inactive will not be presented.
 * Categories with children are assumed to be roll-up categories and they cannot be edited. In the reports you can select whether or not to show these totals. See [Philosophy](https://github.com/jerrymjones/MonthlyBudgetReport/wiki#philosophy) below.
 * This extension works best if your computer has at least a 1280 x 720 minimum display resolution.
@@ -39,9 +38,9 @@ another companion that creates a Summary Page widget which also works properly w
 
 2. Select **Extensions > Monthly Budget Report** to open the budget report window.
 
-3. The first time Monthly Budget Report is run (until a default report is Memorized), you will be presented with a dialog to create a default budget report. You can leave the defaults or modify them as desired. Click OK when you are happy with the settings.
+3. The first time Monthly Budget Report is run (until a default report is Memorized), you will be presented with a dialog to create a default budget report. You can leave the defaults or modify them as desired. When selected, **Use category currency** will show each category in the currency selected for that category. If not selected, any categories set to use a different currency will be converted to the base currency before being displayed. Click OK when you are happy with the settings.
 
-![Create Default Budget Report](https://user-images.githubusercontent.com/19445409/216498596-2b0b7de2-63e4-4fb9-9e85-0c4d5cbad741.png)
+![Screenshot_20230314_205721](https://user-images.githubusercontent.com/19445409/225193917-de8abf8f-153b-440e-a9c5-2734eee03a88.png)
 
 4. After clicking OK in the previous step, your report should be displayed. At this point it is best to go ahead and click the Memorize button. Enter a name for your report then click on the **Default** button to make this the default report that is run whenever you run the Monthly Budget Report extension. Clicking **OK** will save the report but not make it default so you will get prompted every time you start the extension to create a default report.
 
