@@ -42,6 +42,14 @@ another companion that creates a Summary Page widget which also works properly w
 
 ![Screenshot_20230314_205721](https://user-images.githubusercontent.com/19445409/225193917-de8abf8f-153b-440e-a9c5-2734eee03a88.png)
 
+Example of a report segment using the base currency when **Use category currency** is not selected (values are converted to the base currency):
+
+![Mixed currency Budget Report using base currency](https://user-images.githubusercontent.com/19445409/226142904-3a7aec2d-4d86-4d73-b2e8-d02c10ba3906.png)
+
+Example of a report segment using the category currency when **Use category currency** is selected:
+
+![Mixed currency Budget Report using category currency](https://user-images.githubusercontent.com/19445409/226142923-2a3275dc-1238-45e2-ab69-b37aec7c0dcd.png)
+
 4. After clicking OK in the previous step, your report should be displayed. At this point it is best to go ahead and click the Memorize button. Enter a name for your report then click on the **Default** button to make this the default report that is run whenever you run the Monthly Budget Report extension. Clicking **OK** will save the report but not make it default so you will get prompted every time you start the extension to create a default report.
 
 ![Memorize Report](https://user-images.githubusercontent.com/19445409/216499540-4b901f13-6184-4119-ae45-ad7540a83deb.png)
