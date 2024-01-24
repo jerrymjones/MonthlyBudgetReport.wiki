@@ -1,5 +1,7 @@
 # Introducing Monthly Budget Report
 
+## WARNING! As of 1/1/2024 I am no longer maintaining this code. It is freely available for someone else to pick up and maintain.
+
 ![Budget Report Window](https://user-images.githubusercontent.com/19445409/216652689-e32ea536-3e03-4ab4-adfc-c292a2e10be2.png)
 
 Monthly Budget Report is an extension for the [Moneydance](https://moneydance.com/)
